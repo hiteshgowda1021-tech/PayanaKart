@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PayanaKart - Vehicle Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">PayanaKart</div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#vehicles">Explore Vehicles</a></li>
+                <li><a href="#sell">Sell Vehicle</a></li>
+            </ul>
+
+            <button class="login-btn" onclick="showLogin()">
+                Login
+            </button>
+        </nav>
+    </header>
+
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <h1>Find Your Perfect Ride</h1>
+
+            <p>
+                Buy and sell cars and bikes with ease.
+                Your journey starts here!
+            </p>
+
+            <a href="#vehicles" class="hero-btn">
+                Explore Vehicles
+            </a>
+        </div>
+
+    </section>
+
+
+    <!-- Search Section -->
+    <section class="search-section">
+
+        <h2>Find Your Vehicle</h2>
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search car or bike..."
+            >
+
+            <select id="categoryFilter">
+                <option value="all">All Vehicles</option>
+                <option value="car">Cars</option>
+                <option value="bike">Bikes</option>
+            </select>
+
+            <button onclick="searchVehicles()">
+                Search
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Vehicle Listings -->
+    <section class="vehicles-section" id="vehicles">
+
+        <h2>Available Vehicles</h2>
+
+        <div class="vehicle-container" id="vehicleContainer">
+
+            <!-- Vehicle cards will be added using JavaScript -->
+
+        </div>
+
+    </section>
+
+
+    <!-- Sell Vehicle Section -->
+    <section class="sell-section" id="sell">
+
+        <h2>Sell Your Vehicle</h2>
+
+        <p>Want to sell your car or bike? List it on PayanaKart!</p>
+
+        <button onclick="showSellForm()">
+            Add Your Vehicle
+        </button>
+
+    </section>
+
+
+    <!-- Sell Vehicle Form -->
+    <section class="form-section" id="sellForm">
+
+        <h2>Vehicle Details</h2>
+
+        <input type="text" id="vehicleName"
+            placeholder="Vehicle Name">
+
+        <select id="vehicleType">
+            <option value="car">Car</option>
+            <option value="bike">Bike</option>
+        </select>
+
+        <input type="number" id="vehiclePrice"
+            placeholder="Price in ₹">
+
+        <input type="number" id="vehicleYear"
+            placeholder="Manufacturing Year">
+
+        <input type="text" id="vehicleImage"
+            placeholder="Vehicle Image URL">
+
+        <input type="text" id="sellerName"
+            placeholder="Seller Name">
+
+        <input type="tel" id="sellerPhone"
+            placeholder="Seller Phone Number">
+
+        <button onclick="addVehicle()">
+            Submit Listing
+        </button>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <h2>PayanaKart</h2>
+
+        <p>Find Your Ride. Start Your Journey.</p>
+
+        <p>© 2026 PayanaKart. All Rights Reserved.</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
